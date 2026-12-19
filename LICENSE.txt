@@ -1,0 +1,37 @@
+Valheim Charakter Editor
+© 2026 DeathProof2023. All rights reserved / Alle Rechte vorbehalten.
+Contact / Kontakt: css_exitus@yahoo.de
+
+
+ENGLISH
+
+You may use this program free of charge and share it unmodified, as long as
+you do not charge money for it. You may only modify or sell it with the
+author's written permission.
+
+The program is provided as is, without warranty. You use it at your own risk.
+To the extent permitted by law, the author is not liable for damage such as
+lost saves.
+
+Independent project, not affiliated with Iron Gate or Valve. Valheim belongs
+to Iron Gate, Steam belongs to Valve. The program does not include icons or
+texts from Valheim. It reads them from your installed game and stores them in
+the "Spieldaten" folder. They belong to Iron Gate, so do not share that
+folder. The program contains .NET by Microsoft (MIT license).
+
+
+DEUTSCH
+
+Du darfst dieses Programm kostenlos benutzen und unverändert weitergeben,
+solange du kein Geld dafür verlangst. Verändern oder verkaufen darfst du es
+nur mit schriftlicher Erlaubnis des Autors.
+
+Das Programm wird so bereitgestellt, wie es ist, ohne Gewährleistung. Du
+benutzt es auf eigene Gefahr. Der Autor haftet nicht für Schäden, zum Beispiel
+verlorene Spielstände, soweit das Gesetz das zulässt.
+
+Unabhängiges Projekt, nicht mit Iron Gate oder Valve verbunden. Valheim gehört
+Iron Gate, Steam gehört Valve. Das Programm bringt keine Icons oder Texte aus
+Valheim mit. Es liest sie aus deinem installierten Spiel und legt sie im
+Ordner "Spieldaten" ab. Sie gehören Iron Gate, gib diesen Ordner deshalb nicht
+weiter. Das Programm enthält .NET von Microsoft (MIT-Lizenz).
