@@ -1,8 +1,10 @@
 <div align="center">
 
+<a href="../../releases/latest"><img src="docs/download.svg" width="300" alt="Download for Windows / Für Windows herunterladen"></a>
+
 # Valheim Charakter Editor
 
-Edit armor, inventory and skills of your Valheim characters.
+Edit armor, inventory and skills of your Valheim characters.<br>
 Rüstung, Inventar und Skills deiner Valheim-Charaktere bearbeiten.
 
 [English](#english) · [Deutsch](#deutsch)
